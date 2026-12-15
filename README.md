@@ -1,5 +1,7 @@
 # Vaelor Assets
 
+[![REUSE Compliance Check](https://github.com/Project-Vaelor/Vaelor-assets/actions/workflows/reuse.yml/badge.svg)](https://github.com/Project-Vaelor/Vaelor-assets/actions/workflows/reuse.yml)
+
 Репозиторий с 3D-моделями, текстурами и другими игровыми ассетами для проекта **Vaelor**.
 
 > **Важно:** Ассеты в этом репозитории распространяются под разными лицензиями Creative Commons. Перед использованием конкретного файла проверьте его лицензию в файле `REUSE.toml` (тексты всех лицензий находятся в папке `LICENSES/`).
