@@ -1,0 +1,19 @@
+version = 1
+
+[[annotations]]
+path = "**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Project-Vaelor"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "models/campfire/campfire.glb"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Lrp"
+SPDX-License-Identifier = "CC-BY-NC-ND-4.0"
+
+[[annotations]]
+path = "models/man/Male_Casual.glb"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Project-Vaelor"
+SPDX-License-Identifier = "CC0-1.0"
