@@ -1,5 +1,5 @@
 # Godot
 .godot/
-# Импорт моделей Godot (генерируется при открытии проекта-потребителя)
-models/**/*.import
+# Импорт Godot (генерируется при открытии проекта-потребителя)
+*.import
 models/props/campfire/campfire_*.png
