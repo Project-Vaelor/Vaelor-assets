@@ -10,7 +10,7 @@ SPDX-License-Identifier = "CC0-1.0"
 path = "models/props/campfire/campfire.glb"
 precedence = "closest"
 SPDX-FileCopyrightText = "2026 Lrp"
-SPDX-License-Identifier = "CC-BY-NC-ND-4.0"
+SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
 path = "models/characters/man/Male_Casual.glb"
