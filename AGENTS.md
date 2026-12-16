@@ -13,7 +13,7 @@
 | --- | --- |
 | `models/characters/`, `models/props/` | Исходные 3D-модели (`.glb`, хранятся через **Git LFS**) |
 | `props/campfire/` | Сцена и скрипт костра (`campfire.gd`, `campfire.tscn`) |
-| `props/tree/` | Сцена дерева + `.obj`, текстуры `.png`, материалы `.tres` и `.import` файлы |
+| `props/tree/` | Сцена дерева + `.obj`, текстуры `.png`, материалы `.tres` (`.import` генерируются Godot и не коммитятся) |
 | `aux_scene.tscn` | Вспомогательная сцена с инстансом модели персонажа |
 | `remote_player.gd`, `remote_player.tscn` | Сетевой персонаж-заглушка: интерполяция позиции и переключение анимаций `idle`/`walk` |
 | `crate.tscn` | Простая сцена ящика |

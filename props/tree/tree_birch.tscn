@@ -2,7 +2,7 @@
 
 [ext_resource type="ArrayMesh" uid="uid://yo00ws3t3gec" path="res://assets/props/tree/Birch_1.obj" id="1_7up61"]
 [ext_resource type="Material" uid="uid://sqt41cjcpdwo" path="res://assets/props/tree/birch_bark.tres" id="2_oq77k"]
-[ext_resource type="Material" uid="uid://fmb43se1rft7" path="res://assets/props/tree/ birch_leaves.tres" id="3_xhhf6"]
+[ext_resource type="Material" uid="uid://fmb43se1rft7" path="res://assets/props/tree/birch_leaves.tres" id="3_xhhf6"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_lhdda"]
 height = 4.5
